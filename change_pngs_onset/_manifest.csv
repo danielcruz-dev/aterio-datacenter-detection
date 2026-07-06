@@ -1,0 +1,121 @@
+idx,provider,coord_key,onset_date,file,status
+1,"Soluna Holdings, Inc ","26.308142,-97.57277",2021-07-01,001_Soluna_Holdings_Inc_26.308142_-97.57277.png,ok
+2,Rowan Digital Infrastructure,"29.22293,-98.83509",2021-10-01,002_Rowan_Digital_Infrastructure_29.22293_-98.83509.png,ok
+3,Rowan Digital Infrastructure,"29.22342,-98.83852",2021-10-01,003_Rowan_Digital_Infrastructure_29.22342_-98.83852.png,ok
+4,Rowan Digital Infrastructure,"29.22323,-98.83131",2021-10-01,004_Rowan_Digital_Infrastructure_29.22323_-98.83131.png,ok
+5,Rowan Digital Infrastructure,"29.2195,-98.83202",2023-07-01,005_Rowan_Digital_Infrastructure_29.2195_-98.83202.png,ok
+6,Rowan Digital Infrastructure,"29.22308,-98.84129",2021-07-01,006_Rowan_Digital_Infrastructure_29.22308_-98.84129.png,ok
+7,Microsoft,"29.35441,-98.93836",2024-01-01,007_Microsoft_29.35441_-98.93836.png,ok
+8,CyrusOne,"29.415915,-98.786545",2024-04-01,008_CyrusOne_29.415915_-98.786545.png,ok
+9,Microsoft,"29.427292,-98.88036",2025-07-01,009_Microsoft_29.427292_-98.88036.png,ok
+10,Vantage Data Centers,"29.415178,-98.789085",2024-04-01,010_Vantage_Data_Centers_29.415178_-98.789085.png,ok
+11,Microsoft,"29.35252,-98.93817",2025-04-01,011_Microsoft_29.35252_-98.93817.png,ok
+12,Microsoft,"29.427858,-98.877174",2025-07-01,012_Microsoft_29.427858_-98.877174.png,ok
+13,Stream Data Centers,"29.451,-98.714",2021-10-01,013_Stream_Data_Centers_29.451_-98.714.png,ok
+14,Stream Data Centers,"29.452,-98.713",2021-10-01,014_Stream_Data_Centers_29.452_-98.713.png,ok
+15,Microsoft,"29.476305,-98.68004",2022-01-01,015_Microsoft_29.476305_-98.68004.png,ok
+16,Vantage Data Centers,"29.478857,-98.69723",2024-01-01,016_Vantage_Data_Centers_29.478857_-98.69723.png,ok
+17,Microsoft,"29.47155,-98.69943",2023-07-01,017_Microsoft_29.47155_-98.69943.png,ok
+18,Serverfarm,"29.995413,-95.56327",2025-01-01,018_Serverfarm_29.995413_-95.56327.png,ok
+19,Serverfarm,"29.997244,-95.56409",2025-07-01,019_Serverfarm_29.997244_-95.56409.png,ok
+20,Vantage Data Centers,"29.477358,-98.6976",2023-07-01,020_Vantage_Data_Centers_29.477358_-98.6976.png,ok
+21,TRG Datacenters,"30.06738,-95.45978",2022-01-01,021_TRG_Datacenters_30.06738_-95.45978.png,ok
+22,EdgeConnex,"30.143944,-97.561035",2025-07-01,022_EdgeConnex_30.143944_-97.561035.png,ok
+23,EdgeConnex,"30.14207,-97.56228",2025-07-01,023_EdgeConnex_30.14207_-97.56228.png,ok
+24,EdgeConnex,"30.142496,-97.56466",2025-07-01,024_EdgeConnex_30.142496_-97.56466.png,ok
+25,EdgeConnex,"30.14556,-97.55985",2025-10-01,025_EdgeConnex_30.14556_-97.55985.png,ok
+26,TRG Datacenters,"30.301577,-97.715164",2021-07-01,026_TRG_Datacenters_30.301577_-97.715164.png,ok
+27,Sabey Data Centers,"30.490252,-97.64896",2021-10-01,027_Sabey_Data_Centers_30.490252_-97.64896.png,ok
+28,Skybox Datacenters,"30.540564,-97.52029",2022-01-01,028_Skybox_Datacenters_30.540564_-97.52029.png,ok
+29,Poolside,"30.61578,-102.56111",2025-10-01,029_Poolside_30.61578_-102.56111.png,ok
+30,Skybox Datacenters,"30.540195,-97.52161",2022-01-01,030_Skybox_Datacenters_30.540195_-97.52161.png,ok
+31,Oppidan Connect,"31.126144,-97.358116",2025-10-01,031_Oppidan_Connect_31.126144_-97.358116.png,ok
+32,SB Energy,"31.000683,-97.01259",2025-10-01,032_SB_Energy_31.000683_-97.01259.png,ok
+33,SB Energy,"30.99641,-97.01016",2025-10-01,033_SB_Energy_30.99641_-97.01016.png,ok
+34,Facebook,"31.126587,-97.37041",2021-10-01,034_Facebook_31.126587_-97.37041.png,ok
+35,Ionic Digital,"31.51345,-103.44913",2025-10-01,035_Ionic_Digital_31.51345_-103.44913.png,ok
+36,Core Scientific,"31.532862,-103.80628",2025-07-01,036_Core_Scientific_31.532862_-103.80628.png,ok
+37,Core Scientific,"31.532627,-103.8052",2025-07-01,037_Core_Scientific_31.532627_-103.8052.png,ok
+38,Nexus Data Centers,"31.832008,-96.759514",2025-10-01,038_Nexus_Data_Centers_31.832008_-96.759514.png,ok
+39,CyrusOne,"31.848017,-97.370056",2025-10-01,039_CyrusOne_31.848017_-97.370056.png,ok
+40,Nexus Data Centers,"31.835564,-96.774925",2025-10-01,040_Nexus_Data_Centers_31.835564_-96.774925.png,ok
+41,Nexus Data Centers,"31.832785,-96.758125",2025-10-01,041_Nexus_Data_Centers_31.832785_-96.758125.png,ok
+42,CyrusOne,"31.85656,-97.3563",2021-10-01,042_CyrusOne_31.85656_-97.3563.png,ok
+43,CyrusOne,"31.852425,-97.37204",2025-07-01,043_CyrusOne_31.852425_-97.37204.png,ok
+44,Facebook,"31.995487,-106.36299",2025-10-01,044_Facebook_31.995487_-106.36299.png,ok
+45,Power House Data Centers,"32.476604,-97.06903",2025-10-01,045_Power_House_Data_Centers_32.476604_-97.06903.png,ok
+46,Cipher Mining,"32.39725,-100.921585",2021-10-01,046_Cipher_Mining_32.39725_-100.921585.png,ok
+47,Crusoe,"32.49795,-99.791664",2021-07-01,047_Crusoe_32.49795_-99.791664.png,ok
+48,Oracle,"32.503704,-99.77941",2021-07-01,048_Oracle_32.503704_-99.77941.png,ok
+49,Crusoe,"32.499687,-99.78621",2021-10-01,049_Crusoe_32.499687_-99.78621.png,ok
+50,Oracle,"32.503708,-99.782135",2021-07-01,050_Oracle_32.503708_-99.782135.png,ok
+51,Crusoe,"32.499416,-99.782776",2021-07-01,051_Crusoe_32.499416_-99.782776.png,ok
+52,Oracle,"32.503796,-99.781204",2021-07-01,052_Oracle_32.503796_-99.781204.png,ok
+53,Oracle,"32.50452,-99.777794",2021-07-01,053_Oracle_32.50452_-99.777794.png,ok
+54,Oracle,"32.504536,-99.781044",2021-07-01,054_Oracle_32.504536_-99.781044.png,ok
+55,Oracle,"32.50458,-99.77935",2021-07-01,055_Oracle_32.50458_-99.77935.png,ok
+56,Oracle,"32.50471,-99.78218",2021-07-01,056_Oracle_32.50471_-99.78218.png,ok
+57,Google,"32.536476,-96.7931",2022-04-01,057_Google_32.536476_-96.7931.png,ok
+58,Google,"32.536476,-96.79332",2022-04-01,058_Google_32.536476_-96.79332.png,ok
+59,DataBank,"32.53727,-96.73705",2025-01-01,059_DataBank_32.53727_-96.73705.png,ok
+60,DataBank,"32.535164,-96.734505",2025-04-01,060_DataBank_32.535164_-96.734505.png,ok
+61,Vantage Data Centers,"32.540756,-99.541824",2021-07-01,061_Vantage_Data_Centers_32.540756_-99.541824.png,ok
+62,DataBank,"32.539223,-96.737526",2025-04-01,062_DataBank_32.539223_-96.737526.png,ok
+63,Vantage Data Centers,"32.541683,-99.54944",2021-07-01,063_Vantage_Data_Centers_32.541683_-99.54944.png,ok
+64,Vantage Data Centers,"32.541065,-99.54593",2021-07-01,064_Vantage_Data_Centers_32.541065_-99.54593.png,ok
+65,Vantage Data Centers,"32.54219,-99.557014",2021-07-01,065_Vantage_Data_Centers_32.54219_-99.557014.png,ok
+66,Vantage Data Centers,"32.545723,-99.5417",2021-07-01,066_Vantage_Data_Centers_32.545723_-99.5417.png,ok
+67,Vantage Data Centers,"32.54657,-99.548744",2021-07-01,067_Vantage_Data_Centers_32.54657_-99.548744.png,ok
+68,Aligned Data Centers,"32.550045,-97.075",2024-07-01,068_Aligned_Data_Centers_32.550045_-97.075.png,ok
+69,Vantage Data Centers,"32.546726,-99.55178",2021-07-01,069_Vantage_Data_Centers_32.546726_-99.55178.png,ok
+70,QTS Data Centers,"32.584595,-96.69584",2021-10-01,070_QTS_Data_Centers_32.584595_-96.69584.png,ok
+71,Skybox Datacenters,"32.568523,-96.76661",2022-10-01,071_Skybox_Datacenters_32.568523_-96.76661.png,ok
+72,QTS Data Centers,"32.585964,-96.69859",2021-10-01,072_QTS_Data_Centers_32.585964_-96.69859.png,ok
+73,STACK Infrastructure,"32.586296,-96.734955",2025-10-01,073_STACK_Infrastructure_32.586296_-96.734955.png,ok
+74,QTS Data Centers,"32.58548,-96.69655",2021-10-01,074_QTS_Data_Centers_32.58548_-96.69655.png,ok
+75,Iren Ltd,"32.628353,-100.55134",2025-10-01,075_Iren_Ltd_32.628353_-100.55134.png,ok
+76,Equinix,"32.82094,-96.85864",2025-10-01,076_Equinix_32.82094_-96.85864.png,ok
+77,Power House Data Centers,"32.88762,-96.93808",2025-10-01,077_Power_House_Data_Centers_32.88762_-96.93808.png,ok
+78,Power House Data Centers,"32.88784,-96.93911",2025-01-01,078_Power_House_Data_Centers_32.88784_-96.93911.png,ok
+79,CyrusOne,"32.899094,-97.3888",2021-10-01,079_CyrusOne_32.899094_-97.3888.png,ok
+80,Power House Data Centers,"32.888485,-96.940056",2025-01-01,080_Power_House_Data_Centers_32.888485_-96.940056.png,ok
+81,Digital Realty,"32.976925,-96.65036",2025-04-01,081_Digital_Realty_32.976925_-96.65036.png,ok
+82,CyrusOne,"32.900375,-97.39231",2021-07-01,082_CyrusOne_32.900375_-97.39231.png,ok
+83,Digital Realty,"32.97616,-96.651924",2022-10-01,083_Digital_Realty_32.97616_-96.651924.png,ok
+84,Digital Realty,"32.977043,-96.65056",2025-04-01,084_Digital_Realty_32.977043_-96.65056.png,ok
+85,Aligned Data Centers,"33.005688,-96.6566",2025-01-01,085_Aligned_Data_Centers_33.005688_-96.6566.png,ok
+86,Google,"32.98762,-99.58293",2025-07-01,086_Google_32.98762_-99.58293.png,ok
+87,Google,"33.141304,-99.57655",2022-04-01,087_Google_33.141304_-99.57655.png,ok
+88,Galaxy,"33.774467,-100.869026",2021-07-01,088_Galaxy_33.774467_-100.869026.png,ok
+89,Galaxy,"33.77706,-100.86905",2025-04-01,089_Galaxy_33.77706_-100.86905.png,ok
+90,Core Scientific,"33.21511,-97.20849",2021-07-01,090_Core_Scientific_33.21511_-97.20849.png,ok
+91,TeraWulf ,"33.873215,-101.84902",2021-10-01,091_TeraWulf_33.873215_-101.84902.png,ok
+92,Aligned Data Centers,"33.866955,-101.851",2021-10-01,092_Aligned_Data_Centers_33.866955_-101.851.png,ok
+93,Amazon AWS,"34.82275,-79.72179",2025-10-01,093_Amazon_AWS_34.82275_-79.72179.png,ok
+94,xAI,"34.9986,-90.039536",2021-10-01,094_xAI_34.9986_-90.039536.png,ok
+95,xAI,"34.99756,-90.03487",2021-10-01,095_xAI_34.99756_-90.03487.png,ok
+96,Power House Data Centers,"35.31213,-80.70158",2021-07-01,096_Power_House_Data_Centers_35.31213_-80.70158.png,ok
+97,Google,"35.580257,-100.719475",2025-10-01,097_Google_35.580257_-100.719475.png,ok
+98,Microsoft,"35.599,-81.23",2024-01-01,098_Microsoft_35.599_-81.23.png,ok
+99,Google,"35.582996,-100.71945",2021-07-01,099_Google_35.582996_-100.71945.png,ok
+100,Microsoft,"35.623417,-81.31558",2024-01-01,100_Microsoft_35.623417_-81.31558.png,ok
+101,Google,"35.892326,-81.5543",2025-04-01,101_Google_35.892326_-81.5543.png,ok
+102,Facebook,"38.370266,-85.66575",2023-01-01,102_Facebook_38.370266_-85.66575.png,ok
+103,RadiusDC,"36.22239,-86.78433",2025-07-01,103_RadiusDC_36.22239_-86.78433.png,ok
+104,Facebook,"40.06563,-86.54301",2022-10-01,104_Facebook_40.06563_-86.54301.png,ok
+105,Google,"41.03632,-85.05475",2021-07-01,105_Google_41.03632_-85.05475.png,ok
+106,Google,"41.03576,-85.05596",2021-07-01,106_Google_41.03576_-85.05596.png,ok
+107,Google,"41.34282,-96.09369",2021-10-01,107_Google_41.34282_-96.09369.png,ok
+108,Google,"41.036747,-85.05294",2021-07-01,108_Google_41.036747_-85.05294.png,ok
+109,Amazon AWS,"41.503994,-87.28106",2024-07-01,109_Amazon_AWS_41.503994_-87.28106.png,ok
+110,Amazon AWS,"41.659935,-86.47828",2025-07-01,110_Amazon_AWS_41.659935_-86.47828.png,ok
+111,Amazon AWS,"41.69068,-86.46167",2025-01-01,111_Amazon_AWS_41.69068_-86.46167.png,ok
+112,Microsoft,"42.672234,-87.90868",2025-10-01,112_Microsoft_42.672234_-87.90868.png,ok
+113,Google,"41.713512,-86.84118",2025-07-01,113_Google_41.713512_-86.84118.png,ok
+114,Microsoft,"42.672398,-87.91086",2025-07-01,114_Microsoft_42.672398_-87.91086.png,ok
+115,Microsoft,"42.672386,-87.91311",2025-07-01,115_Microsoft_42.672386_-87.91311.png,ok
+116,Microsoft,"42.69507,-87.92084",2025-07-01,116_Microsoft_42.69507_-87.92084.png,ok
+117,Vantage Data Centers,"43.42865,-87.854095",2025-07-01,117_Vantage_Data_Centers_43.42865_-87.854095.png,ok
+118,Facebook,"43.50561,-88.81687",2024-07-01,118_Facebook_43.50561_-88.81687.png,ok
+119,Vantage Data Centers,"43.433285,-87.85471",2025-04-01,119_Vantage_Data_Centers_43.433285_-87.85471.png,ok
+120,Facebook,"43.509846,-88.81457",2025-07-01,120_Facebook_43.509846_-88.81457.png,ok

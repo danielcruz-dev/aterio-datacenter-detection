@@ -1,0 +1,121 @@
+coord_key,proposed_stage,lat,lon,provider,building_names,onset_date,shift_mag,gt_construction_started
+"26.308142,-97.57277",Construction,26.308142,-97.57277,"Soluna Holdings, Inc ",Kati Soluna Data Center Campus phase I,2021-07-01,1.344,1/09/2025
+"29.22293,-98.83509",Construction,29.22293,-98.83509,Rowan Digital Infrastructure,CINCO Data Center 3,2021-10-01,1.659,1/08/2025
+"29.22342,-98.83852",Construction,29.22342,-98.83852,Rowan Digital Infrastructure,CINCO Data Center 2,2021-10-01,3.509,1/08/2025
+"29.22323,-98.83131",Construction,29.22323,-98.83131,Rowan Digital Infrastructure,CINCO Data Center 1,2021-10-01,2.431,1/08/2025
+"29.2195,-98.83202",Construction,29.2195,-98.83202,Rowan Digital Infrastructure,CINCO Data Center 5,2023-07-01,0.916,5/09/2025
+"29.22308,-98.84129",Construction,29.22308,-98.84129,Rowan Digital Infrastructure,CINCO Data Center 4,2021-07-01,1.944,5/09/2025
+"29.35441,-98.93836",Construction,29.35441,-98.93836,Microsoft,Microsoft SAT90 Data Center,2024-01-01,1.159,4/03/2025
+"29.415915,-98.786545",Construction,29.415915,-98.786545,CyrusOne,"Texas Research Park, Data Center Building 2",2024-04-01,2.36,18/07/2024
+"29.427292,-98.88036",Construction,29.427292,-98.88036,Microsoft,Microsoft San Antonio (SAT82),2025-07-01,1.394,15/08/2025
+"29.415178,-98.789085",Construction,29.415178,-98.789085,Vantage Data Centers,TX12 San Antonio Data Center,2024-04-01,2.508,14/09/2025
+"29.35252,-98.93817",Construction,29.35252,-98.93817,Microsoft,Microsoft SAT89 Data Center,2025-04-01,1.241,4/03/2025
+"29.427858,-98.877174",Construction,29.427858,-98.877174,Microsoft,Microsoft San Antonio SAT81,2025-07-01,0.801,20/12/2022
+"29.451,-98.714",Construction,29.451,-98.714,Stream Data Centers,San Antonio V,2021-10-01,3.389,30/03/2024
+"29.452,-98.713",Construction,29.452,-98.713,Stream Data Centers,San Antonio IV,2021-10-01,3.266,30/03/2024
+"29.476305,-98.68004",Construction,29.476305,-98.68004,Microsoft,Microsoft San Antonio (SAT14) Building 2,2022-01-01,2.951,30/03/2022
+"29.478857,-98.69723",Construction,29.478857,-98.69723,Vantage Data Centers,TX21 Vantage Data Centers ,2024-01-01,2.634,30/12/2023
+"29.47155,-98.69943",Construction,29.47155,-98.69943,Microsoft,Microsoft Wiseman Boulevard (SAT15) Building 2,2023-07-01,3.023,1/03/2025
+"29.995413,-95.56327",Construction,29.995413,-95.56327,Serverfarm,CTX2 Data Center,2025-01-01,1.779,15/03/2025
+"29.997244,-95.56409",Construction,29.997244,-95.56409,Serverfarm,CTX1 Data Center,2025-07-01,2.217,19/07/2025
+"29.477358,-98.6976",Construction,29.477358,-98.6976,Vantage Data Centers,TX22 Vantage Data Centers,2023-07-01,2.543,25/09/2025
+"30.06738,-95.45978",Construction,30.06738,-95.45978,TRG Datacenters,HOU2 Data Center,2022-01-01,2.643,15/10/2025
+"30.143944,-97.561035",Construction,30.143944,-97.561035,EdgeConnex,EdgeConnex AUS03,2025-07-01,4.17,10/09/2025
+"30.14207,-97.56228",Construction,30.14207,-97.56228,EdgeConnex,Data Center AUS02 | EdgeConnex AUS02,2025-07-01,4.452,
+"30.142496,-97.56466",Construction,30.142496,-97.56466,EdgeConnex,EdgeConnex AUS01,2025-07-01,3.767,28/08/2025
+"30.14556,-97.55985",Construction,30.14556,-97.55985,EdgeConnex,EdgeConnex AUS04,2025-10-01,3.833,11/08/2025
+"30.301577,-97.715164",Construction,30.301577,-97.715164,TRG Datacenters,TRG Austin Data Center,2021-07-01,1.491,
+"30.490252,-97.64896",Construction,30.490252,-97.64896,Sabey Data Centers,SDC Austin Data Center Building B,2021-10-01,2.269,1/05/2025
+"30.540564,-97.52029",Construction,30.540564,-97.52029,Skybox Datacenters,Power Campus Austin Data Center Building 2,2022-01-01,2.056,1/06/2024
+"30.61578,-102.56111",Construction,30.61578,-102.56111,Poolside,Project Horizon AI Data Center 1 | Project Horizon AI Data Center 2,2025-10-01,1.582,16/01/2026
+"30.540195,-97.52161",Construction,30.540195,-97.52161,Skybox Datacenters,Power Campus Austin Data Center Building 1 | Power Campus Austin Data Center Building 2,2022-01-01,2.531,1/01/2024
+"31.126144,-97.358116",Construction,31.126144,-97.358116,Oppidan Connect,Temple Data Center,2025-10-01,2.54,1/07/2025
+"31.000683,-97.01259",Construction,31.000683,-97.01259,SB Energy,Data Center Building 2,2025-10-01,1.991,1/11/2025
+"30.99641,-97.01016",Construction,30.99641,-97.01016,SB Energy,Data Center Building 1,2025-10-01,0.905,1/11/2025
+"31.126587,-97.37041",Construction,31.126587,-97.37041,Facebook,Data Center (Temple) Building 3,2021-10-01,2.109,1/10/2025
+"31.51345,-103.44913",Construction,31.51345,-103.44913,Ionic Digital,Cedarvale AI DC 1 | Cedarvale AI DC 2,2025-10-01,1.75,1/02/2026
+"31.532862,-103.80628",Construction,31.532862,-103.80628,Core Scientific,Core Scientific Pecos Data Center 1,2025-07-01,1.695,
+"31.532627,-103.8052",Construction,31.532627,-103.8052,Core Scientific,Core Scientific Pecos Data Center 2,2025-07-01,2.74,
+"31.832008,-96.759514",Construction,31.832008,-96.759514,Nexus Data Centers,Nexus Data Center 2,2025-10-01,2.487,16/01/2026
+"31.848017,-97.370056",Construction,31.848017,-97.370056,CyrusOne,CyrusOne DFW17,2025-10-01,1.997,15/01/2025
+"31.835564,-96.774925",Construction,31.835564,-96.774925,Nexus Data Centers,Nexus Data Center 3,2025-10-01,3.461,12/05/2026
+"31.832785,-96.758125",Construction,31.832785,-96.758125,Nexus Data Centers,Nexus Data Center 1,2025-10-01,2.612,16/01/2026
+"31.85656,-97.3563",Construction,31.85656,-97.3563,CyrusOne,CyrusOne DFW10,2021-10-01,2.085,30/07/2025
+"31.852425,-97.37204",Construction,31.852425,-97.37204,CyrusOne,CyrusOne DFW10,2025-07-01,3.678,15/09/2025
+"31.995487,-106.36299",Construction,31.995487,-106.36299,Facebook,El Paso AI Data Center 4,2025-10-01,0.825,28/03/2026
+"32.476604,-97.06903",Construction,32.476604,-97.06903,Power House Data Centers,PowerHouse & Provident Data Center 1 | PowerHouse & Provident Data Center 2 | PowerHouse & Provident Data Center 3,2025-10-01,1.557,2/02/2026
+"32.39725,-100.921585",Construction,32.39725,-100.921585,Cipher Mining,Cipher Mining HPC Data Center,2021-10-01,1.683,15/09/2025
+"32.49795,-99.791664",Construction,32.49795,-99.791664,Crusoe,AI Data Center Building 25 | AI Data Center Building 26 | AI Data Center Building 27 | AI Data Center Building 28,2021-07-01,1.638,15/04/2025
+"32.503704,-99.77941",Construction,32.503704,-99.77941,Oracle,Data Center 5,2021-07-01,2.452,
+"32.499687,-99.78621",Construction,32.499687,-99.78621,Crusoe,AI Data Center Building 21 | AI Data Center Building 22 | AI Data Center Building 23 | AI Data Center Building 24,2021-10-01,2.694,15/04/2025
+"32.503708,-99.782135",Construction,32.503708,-99.782135,Oracle,Data Center 1,2021-07-01,2.286,
+"32.499416,-99.782776",Construction,32.499416,-99.782776,Crusoe,AI Data Center Building 17 | AI Data Center Building 18 | AI Data Center Building 19 | AI Data Center Building 20,2021-07-01,0.928,15/04/2025
+"32.503796,-99.781204",Construction,32.503796,-99.781204,Oracle,Data Center 4,2021-07-01,2.326,
+"32.50452,-99.777794",Construction,32.50452,-99.777794,Oracle,Data Center 7,2021-07-01,2.091,
+"32.504536,-99.781044",Construction,32.504536,-99.781044,Oracle,Data Center 3,2021-07-01,2.16,
+"32.50458,-99.77935",Construction,32.50458,-99.77935,Oracle,Data Center 6,2021-07-01,2.39,
+"32.50471,-99.78218",Construction,32.50471,-99.78218,Oracle,Data Center 2,2021-07-01,1.943,
+"32.536476,-96.7931",Construction,32.536476,-96.7931,Google,Google Red Oak Data Center Building 3,2022-04-01,3.803,
+"32.536476,-96.79332",Construction,32.536476,-96.79332,Google,Google Red Oak Data Center Building 2,2022-04-01,3.733,1/01/2025
+"32.53727,-96.73705",Construction,32.53727,-96.73705,DataBank,DFW-RedOak DFW11,2025-01-01,1.538,1/12/2024
+"32.535164,-96.734505",Construction,32.535164,-96.734505,DataBank,DFW-RedOak DFW9,2025-04-01,0.841,1/12/2024
+"32.540756,-99.541824",Construction,32.540756,-99.541824,Vantage Data Centers,Shackelford Data Center 2,2021-07-01,3.33,18/08/2025
+"32.539223,-96.737526",Construction,32.539223,-96.737526,DataBank,DFW-RedOak DFW12,2025-04-01,1.607,1/12/2024
+"32.541683,-99.54944",Construction,32.541683,-99.54944,Vantage Data Centers,Shackelford Data Center 3,2021-07-01,3.142,18/08/2025
+"32.541065,-99.54593",Construction,32.541065,-99.54593,Vantage Data Centers,Shackelford Data Center 1,2021-07-01,3.091,18/08/2025
+"32.54219,-99.557014",Construction,32.54219,-99.557014,Vantage Data Centers,Shackelford Data Center 5,2021-07-01,3.354,1/12/2025
+"32.545723,-99.5417",Construction,32.545723,-99.5417,Vantage Data Centers,Shackelford Data Center 7,2021-07-01,3.558,1/03/2026
+"32.54657,-99.548744",Construction,32.54657,-99.548744,Vantage Data Centers,Shackelford Data Center 8,2021-07-01,2.99,1/04/2026
+"32.550045,-97.075",Construction,32.550045,-97.075,Aligned Data Centers,DFW-03 Dallas Data Center,2024-07-01,2.354,15/07/2024
+"32.546726,-99.55178",Construction,32.546726,-99.55178,Vantage Data Centers,Shackelford Data Center 9,2021-07-01,3.216,15/02/2026
+"32.584595,-96.69584",Construction,32.584595,-96.69584,QTS Data Centers,QTS DFW2-DC4,2021-10-01,3.448,15/11/2025
+"32.568523,-96.76661",Construction,32.568523,-96.76661,Skybox Datacenters,Power Campus Dallas Data Center Building 1,2022-10-01,2.409,20/04/2024
+"32.585964,-96.69859",Construction,32.585964,-96.69859,QTS Data Centers,QTS DFW2 DC1,2021-10-01,2.99,15/11/2024
+"32.586296,-96.734955",Construction,32.586296,-96.734955,STACK Infrastructure,DFW02A - Dallas Data Center | DFW02B - Dallas Data Center,2025-10-01,2.137,15/06/2025
+"32.58548,-96.69655",Construction,32.58548,-96.69655,QTS Data Centers,QTS DFW2 DC2,2021-10-01,3.408,1/05/2025
+"32.628353,-100.55134",Construction,32.628353,-100.55134,Iren Ltd,Sweetwater 1 Data Center 1,2025-10-01,2.356,1/08/2025
+"32.82094,-96.85864",Construction,32.82094,-96.85864,Equinix,DA12 Dallas Data Center,2025-10-01,4.397,19/02/2026
+"32.88762,-96.93808",Construction,32.88762,-96.93808,Power House Data Centers,PowerHouse Irving Building 2,2025-10-01,1.361,30/11/2024
+"32.88784,-96.93911",Construction,32.88784,-96.93911,Power House Data Centers,PowerHouse Irving Building 1,2025-01-01,2.432,30/11/2024
+"32.899094,-97.3888",Construction,32.899094,-97.3888,CyrusOne,CyrusOne DFW8,2021-10-01,1.321,15/06/2025
+"32.888485,-96.940056",Construction,32.888485,-96.940056,Power House Data Centers,PowerHouse Irving Building 3,2025-01-01,2.848,30/11/2024
+"32.976925,-96.65036",Construction,32.976925,-96.65036,Digital Realty,Garland Data Center Building 2,2025-04-01,1.909,1/03/2025
+"32.900375,-97.39231",Construction,32.900375,-97.39231,CyrusOne,DFW7 Fort Worth Data Center,2021-07-01,2.829,1/03/2025
+"32.97616,-96.651924",Construction,32.97616,-96.651924,Digital Realty,Garland Data Center Building 3,2022-10-01,2.114,1/03/2025
+"32.977043,-96.65056",Construction,32.977043,-96.65056,Digital Realty,Garland Data Center Building 4,2025-04-01,2.095,1/03/2025
+"33.005688,-96.6566",Construction,33.005688,-96.6566,Aligned Data Centers,DFW-04 Dallas Data Center,2025-01-01,1.903,15/01/2025
+"32.98762,-99.58293",Construction,32.98762,-99.58293,Google,South Haskell County Data Center 2,2025-07-01,3.456,1/11/2025
+"33.141304,-99.57655",Construction,33.141304,-99.57655,Google,North Haskell County Data Center 1,2022-04-01,1.73,5/02/2026
+"33.774467,-100.869026",Construction,33.774467,-100.869026,Galaxy,Helios Phase 1,2021-07-01,1.5,30/03/2025
+"33.77706,-100.86905",Construction,33.77706,-100.86905,Galaxy,Helios Phase 2 B,2025-04-01,3.067,15/03/2026
+"33.21511,-97.20849",Construction,33.21511,-97.20849,Core Scientific,Core Scientific Denton Data Center (phase 3),2021-07-01,1.579,1/08/2025
+"33.873215,-101.84902",Construction,33.873215,-101.84902,TeraWulf ,Abernathy Data Center 1,2021-10-01,2.183,1/11/2025
+"33.866955,-101.851",Construction,33.866955,-101.851,Aligned Data Centers,LBB-02 Abernathy Data Center,2021-10-01,2.682,15/03/2026
+"34.82275,-79.72179",Construction,34.82275,-79.72179,Amazon AWS,AWS Energy Way Data Center 1 | AWS Energy Way Data Center 2 | AWS Energy Way Data Center 3 | AWS Energy Way Data Center 4,2025-10-01,0.967,1/10/2025
+"34.9986,-90.039536",Construction,34.9986,-90.039536,xAI,Colossus 2 - Macrohard (Building 2),2021-10-01,2.289,19/01/2026
+"34.99756,-90.03487",Construction,34.99756,-90.03487,xAI,Colossus 2 - Macrohard (Phase 2) | Google Lease - Colossus 2,2021-10-01,3.213,1/10/2025
+"35.31213,-80.70158",Construction,35.31213,-80.70158,Power House Data Centers,PowerHouse Charlotte Building 1 | PowerHouse Charlotte Building 2,2021-07-01,3.38,15/08/2025
+"35.580257,-100.719475",Construction,35.580257,-100.719475,Google,Meitner Data Center 1,2025-10-01,1.479,1/12/2025
+"35.599,-81.23",Construction,35.599,-81.23,Microsoft,Microsoft Project Yoga Data Center 1,2024-01-01,2.848,1/07/2024
+"35.582996,-100.71945",Construction,35.582996,-100.71945,Google,Meitner Data Center 2,2021-07-01,2.874,3/02/2026
+"35.623417,-81.31558",Construction,35.623417,-81.31558,Microsoft,Microsoft Hickory Data Center Building 1,2024-01-01,1.855,15/07/2024
+"35.892326,-81.5543",Construction,35.892326,-81.5543,Google,Lenoir NC Data Center Building 4,2025-04-01,4.449,15/11/2024
+"38.370266,-85.66575",Construction,38.370266,-85.66575,Facebook,AI Data Center Building 1,2023-01-01,1.671,25/01/2024
+"36.22239,-86.78433",Construction,36.22239,-86.78433,RadiusDC,RadiusDC Nashville Data Center,2025-07-01,1.871,1/09/2025
+"40.06563,-86.54301",Construction,40.06563,-86.54301,Facebook,R3-DATACENTER BUILDING 1 | R3-DATACENTER BUILDING 2,2022-10-01,0.865,15/10/2025
+"41.03632,-85.05475",Construction,41.03632,-85.05475,Google,Project Zodiac Fort Wayne Data Center Building 3,2021-07-01,2.395,31/07/2025
+"41.03576,-85.05596",Construction,41.03576,-85.05596,Google,Project Zodiac Fort Wayne Data Center Building 6,2021-07-01,2.267,1/09/2025
+"41.34282,-96.09369",Construction,41.34282,-96.09369,Google,Omaha NE Data Center Building 4,2021-10-01,3.163,15/02/2026
+"41.036747,-85.05294",Construction,41.036747,-85.05294,Google,Project Zodiac Fort Wayne Data Center Building 5,2021-07-01,1.359,1/09/2025
+"41.503994,-87.28106",Construction,41.503994,-87.28106,Amazon AWS,Hobart Data Center 2,2024-07-01,1.617,1/03/2026
+"41.659935,-86.47828",Construction,41.659935,-86.47828,Amazon AWS,AWS - St. Olive Township Building 21,2025-07-01,1.197,1/03/2026
+"41.69068,-86.46167",Construction,41.69068,-86.46167,Amazon AWS,AWS - St. Olive Township Building 18,2025-01-01,1.748,1/08/2025
+"42.672234,-87.90868",Construction,42.672234,-87.90868,Microsoft,AI Data Center - Mount Pleasant Building 4,2025-10-01,1.207,25/01/2025
+"41.713512,-86.84118",Construction,41.713512,-86.84118,Google,Project Maize,2025-07-01,1.15,1/09/2025
+"42.672398,-87.91086",Construction,42.672398,-87.91086,Microsoft,AI Data Center - Mount Pleasant Building 5,2025-07-01,1.43,25/01/2025
+"42.672386,-87.91311",Construction,42.672386,-87.91311,Microsoft,AI Data Center - Mount Pleasant Building 6,2025-07-01,1.245,25/01/2025
+"42.69507,-87.92084",Construction,42.69507,-87.92084,Microsoft,Microsoft Mount Pleasant Building 1 ,2025-07-01,0.955,31/10/2024
+"43.42865,-87.854095",Construction,43.42865,-87.854095,Vantage Data Centers,Vantage WI Data Center 3,2025-07-01,1.565,1/02/2026
+"43.50561,-88.81687",Construction,43.50561,-88.81687,Facebook,Beaver Dam Data Center 2,2024-07-01,0.99,1/06/2025
+"43.433285,-87.85471",Construction,43.433285,-87.85471,Vantage Data Centers,Vantage WI Data Center 1,2025-04-01,0.986,13/12/2025
+"43.509846,-88.81457",Construction,43.509846,-88.81457,Facebook,Beaver Dam Data Center 1,2025-07-01,1.226,15/06/2025

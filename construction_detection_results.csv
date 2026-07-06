@@ -1,0 +1,201 @@
+coord_key,lat,lon,provider,building_names,gt_construction_started,detected,onset_date,shift_mag,n_months,status
+"26.308142,-97.57277",26.308142,-97.57277,"Soluna Holdings, Inc ",Kati Soluna Data Center Campus phase I,1/09/2025,True,2021-07-01,1.344,21,ok
+"29.22293,-98.83509",29.22293,-98.83509,Rowan Digital Infrastructure,CINCO Data Center 3,1/08/2025,True,2021-10-01,1.659,18,ok
+"29.22342,-98.83852",29.22342,-98.83852,Rowan Digital Infrastructure,CINCO Data Center 2,1/08/2025,True,2021-10-01,3.509,19,ok
+"29.22323,-98.83131",29.22323,-98.83131,Rowan Digital Infrastructure,CINCO Data Center 1,1/08/2025,True,2021-10-01,2.431,19,ok
+"29.2195,-98.83202",29.2195,-98.83202,Rowan Digital Infrastructure,CINCO Data Center 5,5/09/2025,True,2023-07-01,0.916,19,ok
+"29.22308,-98.84129",29.22308,-98.84129,Rowan Digital Infrastructure,CINCO Data Center 4,5/09/2025,True,2021-07-01,1.944,20,ok
+"29.35441,-98.93836",29.35441,-98.93836,Microsoft,Microsoft SAT90 Data Center,4/03/2025,True,2024-01-01,1.159,16,ok
+"29.415915,-98.786545",29.415915,-98.786545,CyrusOne,"Texas Research Park, Data Center Building 2",18/07/2024,True,2024-04-01,2.36,18,ok
+"29.427292,-98.88036",29.427292,-98.88036,Microsoft,Microsoft San Antonio (SAT82),15/08/2025,True,2025-07-01,1.394,18,ok
+"29.415178,-98.789085",29.415178,-98.789085,Vantage Data Centers,TX12 San Antonio Data Center,14/09/2025,True,2024-04-01,2.508,15,ok
+"29.35252,-98.93817",29.35252,-98.93817,Microsoft,Microsoft SAT89 Data Center,4/03/2025,True,2025-04-01,1.241,17,ok
+"29.427858,-98.877174",29.427858,-98.877174,Microsoft,Microsoft San Antonio SAT81,20/12/2022,True,2025-07-01,0.801,18,ok
+"29.451,-98.714",29.451,-98.714,Stream Data Centers,San Antonio V,30/03/2024,True,2021-10-01,3.389,18,ok
+"29.452,-98.713",29.452,-98.713,Stream Data Centers,San Antonio IV,30/03/2024,True,2021-10-01,3.266,18,ok
+"29.476305,-98.68004",29.476305,-98.68004,Microsoft,Microsoft San Antonio (SAT14) Building 2,30/03/2022,True,2022-01-01,2.951,16,ok
+"29.478857,-98.69723",29.478857,-98.69723,Vantage Data Centers,TX21 Vantage Data Centers ,30/12/2023,True,2024-01-01,2.634,16,ok
+"29.76249,-97.98844",29.76249,-97.98844,CloudBurst,Data Center 1,15/11/2025,False,,,18,ok
+"29.47155,-98.69943",29.47155,-98.69943,Microsoft,Microsoft Wiseman Boulevard (SAT15) Building 2,1/03/2025,True,2023-07-01,3.023,17,ok
+"29.995413,-95.56327",29.995413,-95.56327,Serverfarm,CTX2 Data Center,15/03/2025,True,2025-01-01,1.779,17,ok
+"29.997244,-95.56409",29.997244,-95.56409,Serverfarm,CTX1 Data Center,19/07/2025,True,2025-07-01,2.217,18,ok
+"29.477358,-98.6976",29.477358,-98.6976,Vantage Data Centers,TX22 Vantage Data Centers,25/09/2025,True,2023-07-01,2.543,16,ok
+"30.06738,-95.45978",30.06738,-95.45978,TRG Datacenters,HOU2 Data Center,15/10/2025,True,2022-01-01,2.643,18,ok
+"30.143944,-97.561035",30.143944,-97.561035,EdgeConnex,EdgeConnex AUS03,10/09/2025,True,2025-07-01,4.17,20,ok
+"30.14207,-97.56228",30.14207,-97.56228,EdgeConnex,Data Center AUS02 | EdgeConnex AUS02,,True,2025-07-01,4.452,20,ok
+"30.142496,-97.56466",30.142496,-97.56466,EdgeConnex,EdgeConnex AUS01,28/08/2025,True,2025-07-01,3.767,20,ok
+"30.14556,-97.55985",30.14556,-97.55985,EdgeConnex,EdgeConnex AUS04,11/08/2025,True,2025-10-01,3.833,19,ok
+"30.301577,-97.715164",30.301577,-97.715164,TRG Datacenters,TRG Austin Data Center,,True,2021-07-01,1.491,20,ok
+"30.490252,-97.64896",30.490252,-97.64896,Sabey Data Centers,SDC Austin Data Center Building B,1/05/2025,True,2021-10-01,2.269,17,ok
+"30.540564,-97.52029",30.540564,-97.52029,Skybox Datacenters,Power Campus Austin Data Center Building 2,1/06/2024,True,2022-01-01,2.056,19,ok
+"30.61578,-102.56111",30.61578,-102.56111,Poolside,Project Horizon AI Data Center 1 | Project Horizon AI Data Center 2,16/01/2026,True,2025-10-01,1.582,21,ok
+"30.540195,-97.52161",30.540195,-97.52161,Skybox Datacenters,Power Campus Austin Data Center Building 1 | Power Campus Austin Data Center Building 2,1/01/2024,True,2022-01-01,2.531,19,ok
+"31.126144,-97.358116",31.126144,-97.358116,Oppidan Connect,Temple Data Center,1/07/2025,True,2025-10-01,2.54,19,ok
+"31.000683,-97.01259",31.000683,-97.01259,SB Energy,Data Center Building 2,1/11/2025,True,2025-10-01,1.991,20,ok
+"30.99641,-97.01016",30.99641,-97.01016,SB Energy,Data Center Building 1,1/11/2025,True,2025-10-01,0.905,18,ok
+"31.126587,-97.37041",31.126587,-97.37041,Facebook,Data Center (Temple) Building 3,1/10/2025,True,2021-10-01,2.109,19,ok
+"30.540491,-97.51865",30.540491,-97.51865,Skybox Datacenters,Power Campus Austin Data Center Building 3,1/07/2024,False,,,0,error: stats failed after retries
+"31.51345,-103.44913",31.51345,-103.44913,Ionic Digital,Cedarvale AI DC 1 | Cedarvale AI DC 2,1/02/2026,True,2025-10-01,1.75,20,ok
+"31.532862,-103.80628",31.532862,-103.80628,Core Scientific,Core Scientific Pecos Data Center 1,,True,2025-07-01,1.695,18,ok
+"31.062168,-97.28291",31.062168,-97.28291,Rowan Digital Infrastructure,Temple Data Center 1,1/11/2025,False,,,0,error: stats failed after retries
+"31.532627,-103.8052",31.532627,-103.8052,Core Scientific,Core Scientific Pecos Data Center 2,,True,2025-07-01,2.74,18,ok
+"31.689644,-103.06842",31.689644,-103.06842,Cipher Mining,Black Pearl Data Center 2,28/07/2024,False,,,18,ok
+"31.688906,-103.07105",31.688906,-103.07105,Cipher Mining,Black Pearl Data Center 4,15/04/2026,False,,,18,ok
+"31.689463,-103.06904",31.689463,-103.06904,Cipher Mining,Black Pearl Data Center 3,17/08/2024,False,,,18,ok
+"31.530767,-103.798874",31.530767,-103.798874,Core Scientific,Core Scientific Pecos Data Center 7,15/03/2026,False,,,0,error: stats failed after retries
+"31.689919,-103.06791",31.689919,-103.06791,Cipher Mining,Black Pearl Data Center 1,13/06/2024,False,,,18,ok
+"31.832008,-96.759514",31.832008,-96.759514,Nexus Data Centers,Nexus Data Center 2,16/01/2026,True,2025-10-01,2.487,20,ok
+"31.532784,-103.80418",31.532784,-103.80418,Core Scientific,Core Scientific Pecos Data Center 3,,False,,,0,error: stats failed after retries
+"31.848017,-97.370056",31.848017,-97.370056,CyrusOne,CyrusOne DFW17,15/01/2025,True,2025-10-01,1.997,19,ok
+"31.835564,-96.774925",31.835564,-96.774925,Nexus Data Centers,Nexus Data Center 3,12/05/2026,True,2025-10-01,3.461,20,ok
+"31.832785,-96.758125",31.832785,-96.758125,Nexus Data Centers,Nexus Data Center 1,16/01/2026,True,2025-10-01,2.612,20,ok
+"31.879818,-96.1187",31.879818,-96.1187,CyrusOne,Freestone Energy Center Campus Building 1,10/04/2026,False,2025-04-01,-0.783,17,ok
+"31.85656,-97.3563",31.85656,-97.3563,CyrusOne,CyrusOne DFW10,30/07/2025,True,2021-10-01,2.085,20,ok
+"31.99422,-106.35449",31.99422,-106.35449,Facebook,El Paso AI Data Center 2,15/09/2025,False,2025-07-01,-2.504,19,ok
+"31.846867,-97.368904",31.846867,-97.368904,CyrusOne,CyrusOne DFW18,30/12/2025,False,,,0,error: stats failed after retries
+"31.994616,-106.35179",31.994616,-106.35179,Facebook,El Paso AI Data Center 3,15/09/2025,False,2025-07-01,-2.388,19,ok
+"31.852425,-97.37204",31.852425,-97.37204,CyrusOne,CyrusOne DFW10,15/09/2025,True,2025-07-01,3.678,18,ok
+"31.995428,-106.36953",31.995428,-106.36953,Facebook,El Paso AI Data Center 5,28/03/2026,False,2025-07-01,-2.344,20,ok
+"32.371185,-102.98885",32.371185,-102.98885,Cipher Mining,Stingray Data Center,15/02/2026,False,,,20,ok
+"31.85077,-97.37174",31.85077,-97.37174,CyrusOne,CyrusOne DFW11,1/06/2025,False,,,0,error: stats failed after retries
+"31.993717,-106.35735",31.993717,-106.35735,Facebook,El Paso AI Data Center 1,15/09/2025,False,,,0,"error: HTTPSConnectionPool(host='sh.dataspace.copernicus.eu', port=443): Max retries ex"
+"31.995487,-106.36299",31.995487,-106.36299,Facebook,El Paso AI Data Center 4,28/03/2026,True,2025-10-01,0.825,19,ok
+"32.476604,-97.06903",32.476604,-97.06903,Power House Data Centers,PowerHouse & Provident Data Center 1 | PowerHouse & Provident Data Center 2 | PowerHouse & Provident Data Center 3,2/02/2026,True,2025-10-01,1.557,20,ok
+"32.492416,-99.77801",32.492416,-99.77801,Crusoe,AI Data Center Building 33,15/04/2026,False,,,16,ok
+"32.39725,-100.921585",32.39725,-100.921585,Cipher Mining,Cipher Mining HPC Data Center,15/09/2025,True,2021-10-01,1.683,18,ok
+"32.497444,-99.79654",32.497444,-99.79654,Crusoe,AI Data Center Building 29 | AI Data Center Building 30 | AI Data Center Building 31 | AI Data Center Building 32,1/06/2025,False,,,0,"error: HTTPSConnectionPool(host='sh.dataspace.copernicus.eu', port=443): Max retries ex"
+"32.49164,-99.7846",32.49164,-99.7846,Crusoe,AI Data Center Building 34,15/04/2026,False,,,15,ok
+"32.49795,-99.791664",32.49795,-99.791664,Crusoe,AI Data Center Building 25 | AI Data Center Building 26 | AI Data Center Building 27 | AI Data Center Building 28,15/04/2025,True,2021-07-01,1.638,16,ok
+"32.503704,-99.77941",32.503704,-99.77941,Oracle,Data Center 5,,True,2021-07-01,2.452,17,ok
+"31.995337,-106.37327",31.995337,-106.37327,Facebook,El Paso AI Data Center 6,28/03/2026,False,,,0,"error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+"32.499687,-99.78621",32.499687,-99.78621,Crusoe,AI Data Center Building 21 | AI Data Center Building 22 | AI Data Center Building 23 | AI Data Center Building 24,15/04/2025,True,2021-10-01,2.694,14,ok
+"32.503708,-99.782135",32.503708,-99.782135,Oracle,Data Center 1,,True,2021-07-01,2.286,16,ok
+"32.499416,-99.782776",32.499416,-99.782776,Crusoe,AI Data Center Building 17 | AI Data Center Building 18 | AI Data Center Building 19 | AI Data Center Building 20,15/04/2025,True,2021-07-01,0.928,15,ok
+"32.503723,-99.777725",32.503723,-99.777725,Oracle,Data Center 8,,False,2025-10-01,0.789,16,ok
+"32.503796,-99.781204",32.503796,-99.781204,Oracle,Data Center 4,,True,2021-07-01,2.326,17,ok
+"32.50452,-99.777794",32.50452,-99.777794,Oracle,Data Center 7,,True,2021-07-01,2.091,18,ok
+"32.504536,-99.781044",32.504536,-99.781044,Oracle,Data Center 3,,True,2021-07-01,2.16,17,ok
+"32.50458,-99.77935",32.50458,-99.77935,Oracle,Data Center 6,,True,2021-07-01,2.39,17,ok
+"32.50471,-99.78218",32.50471,-99.78218,Oracle,Data Center 2,,True,2021-07-01,1.943,17,ok
+"32.536476,-96.7931",32.536476,-96.7931,Google,Google Red Oak Data Center Building 3,,True,2022-04-01,3.803,19,ok
+"32.536476,-96.79332",32.536476,-96.79332,Google,Google Red Oak Data Center Building 2,1/01/2025,True,2022-04-01,3.733,19,ok
+"32.53727,-96.73705",32.53727,-96.73705,DataBank,DFW-RedOak DFW11,1/12/2024,True,2025-01-01,1.538,18,ok
+"32.535164,-96.734505",32.535164,-96.734505,DataBank,DFW-RedOak DFW9,1/12/2024,True,2025-04-01,0.841,18,ok
+"32.540756,-99.541824",32.540756,-99.541824,Vantage Data Centers,Shackelford Data Center 2,18/08/2025,True,2021-07-01,3.33,20,ok
+"32.539223,-96.737526",32.539223,-96.737526,DataBank,DFW-RedOak DFW12,1/12/2024,True,2025-04-01,1.607,18,ok
+"32.541683,-99.54944",32.541683,-99.54944,Vantage Data Centers,Shackelford Data Center 3,18/08/2025,True,2021-07-01,3.142,20,ok
+"32.445496,-97.057304",32.445496,-97.057304,Google,"Midlothian, TX Data Center Building 4",1/10/2025,False,,,0,"error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+"32.541065,-99.54593",32.541065,-99.54593,Vantage Data Centers,Shackelford Data Center 1,18/08/2025,True,2021-07-01,3.091,20,ok
+"32.54219,-99.557014",32.54219,-99.557014,Vantage Data Centers,Shackelford Data Center 5,1/12/2025,True,2021-07-01,3.354,20,ok
+"32.537502,-96.734566",32.537502,-96.734566,DataBank,DFW-RedOak DFW10,1/12/2024,False,,,0,error: stats failed after retries
+"32.537632,-96.80417",32.537632,-96.80417,Compass Datacenters,Red Oak VI  Dallas/Fort Worth,1/10/2021,False,,,0,error: stats failed after retries
+"32.545723,-99.5417",32.545723,-99.5417,Vantage Data Centers,Shackelford Data Center 7,1/03/2026,True,2021-07-01,3.558,21,ok
+"32.54657,-99.548744",32.54657,-99.548744,Vantage Data Centers,Shackelford Data Center 8,1/04/2026,True,2021-07-01,2.99,21,ok
+"32.550045,-97.075",32.550045,-97.075,Aligned Data Centers,DFW-03 Dallas Data Center,15/07/2024,True,2024-07-01,2.354,18,ok
+"32.546726,-99.55178",32.546726,-99.55178,Vantage Data Centers,Shackelford Data Center 9,15/02/2026,True,2021-07-01,3.216,21,ok
+"32.584595,-96.69584",32.584595,-96.69584,QTS Data Centers,QTS DFW2-DC4,15/11/2025,True,2021-10-01,3.448,18,ok
+"32.541897,-99.5531",32.541897,-99.5531,Vantage Data Centers,Shackelford Data Center 4,1/11/2025,False,,,0,error: stats failed after retries
+"32.568523,-96.76661",32.568523,-96.76661,Skybox Datacenters,Power Campus Dallas Data Center Building 1,20/04/2024,True,2022-10-01,2.409,19,ok
+"32.585964,-96.69859",32.585964,-96.69859,QTS Data Centers,QTS DFW2 DC1,15/11/2024,True,2021-10-01,2.99,19,ok
+"32.546,-99.54525",32.546,-99.54525,Vantage Data Centers,Shackelford Data Center 6,15/02/2026,False,,,0,error: stats failed after retries
+"32.586296,-96.734955",32.586296,-96.734955,STACK Infrastructure,DFW02A - Dallas Data Center | DFW02B - Dallas Data Center,15/06/2025,True,2025-10-01,2.137,19,ok
+"32.547203,-99.555916",32.547203,-99.555916,Vantage Data Centers,Shackelford Data Center 10,10/02/2026,False,,,0,error: stats failed after retries
+"32.58548,-96.69655",32.58548,-96.69655,QTS Data Centers,QTS DFW2 DC2,1/05/2025,True,2021-10-01,3.408,18,ok
+"32.689194,-97.4934",32.689194,-97.4934,Edged Energy,Edged Data Center 1 | Edged Data Center 2,14/12/2025,False,2025-07-01,0.028,19,ok
+"32.628353,-100.55134",32.628353,-100.55134,Iren Ltd,Sweetwater 1 Data Center 1,1/08/2025,True,2025-10-01,2.356,19,ok
+"32.82094,-96.85864",32.82094,-96.85864,Equinix,DA12 Dallas Data Center,19/02/2026,True,2025-10-01,4.397,18,ok
+"32.58488,-96.69499",32.58488,-96.69499,QTS Data Centers,QTS DFW2 DC3,1/08/2025,False,,,0,error: stats failed after retries
+"32.88762,-96.93808",32.88762,-96.93808,Power House Data Centers,PowerHouse Irving Building 2,30/11/2024,True,2025-10-01,1.361,18,ok
+"32.88784,-96.93911",32.88784,-96.93911,Power House Data Centers,PowerHouse Irving Building 1,30/11/2024,True,2025-01-01,2.432,18,ok
+"32.84884,-97.2457",32.84884,-97.2457,Company Not Disclosed,Wuliger Way Data Center,5/01/2026,False,,,19,ok
+"32.628365,-100.55346",32.628365,-100.55346,Iren Ltd,Sweetwater 1 Data Center 2,1/03/2026,False,,,0,error: stats failed after retries
+"32.899094,-97.3888",32.899094,-97.3888,CyrusOne,CyrusOne DFW8,15/06/2025,True,2021-10-01,1.321,20,ok
+"32.79078,-96.8001",32.79078,-96.8001,TRG Datacenters,TRG Dallas Data Center,,False,,,0,error: stats failed after retries
+"32.888485,-96.940056",32.888485,-96.940056,Power House Data Centers,PowerHouse Irving Building 3,30/11/2024,True,2025-01-01,2.848,18,ok
+"32.976925,-96.65036",32.976925,-96.65036,Digital Realty,Garland Data Center Building 2,1/03/2025,True,2025-04-01,1.909,19,ok
+"32.821022,-96.85875",32.821022,-96.85875,Equinix,DA12 Data Center,19/02/2026,False,,,0,error: stats failed after retries
+"32.900375,-97.39231",32.900375,-97.39231,CyrusOne,DFW7 Fort Worth Data Center,1/03/2025,True,2021-07-01,2.829,21,ok
+"32.97616,-96.651924",32.97616,-96.651924,Digital Realty,Garland Data Center Building 3,1/03/2025,True,2022-10-01,2.114,20,ok
+"32.977043,-96.65056",32.977043,-96.65056,Digital Realty,Garland Data Center Building 4,1/03/2025,True,2025-04-01,2.095,19,ok
+"33.005688,-96.6566",33.005688,-96.6566,Aligned Data Centers,DFW-04 Dallas Data Center,15/01/2025,True,2025-01-01,1.903,21,ok
+"32.98762,-99.58293",32.98762,-99.58293,Google,South Haskell County Data Center 2,1/11/2025,True,2025-07-01,3.456,19,ok
+"32.907192,-97.39583",32.907192,-97.39583,Grupo ACS,Hicks Field DFW 11,19/03/2026,False,,,0,error: stats failed after retries
+"33.141304,-99.57655",33.141304,-99.57655,Google,North Haskell County Data Center 1,5/02/2026,True,2022-04-01,1.73,17,ok
+"33.774467,-100.869026",33.774467,-100.869026,Galaxy,Helios Phase 1,30/03/2025,True,2021-07-01,1.5,19,ok
+"32.979424,-96.65852",32.979424,-96.65852,NTT Global Data Centers,TX4 Dallas Data Center,1/09/2024,False,,,0,error: stats failed after retries
+"32.987514,-99.58715",32.987514,-99.58715,Google,South Haskell County Data Center 1 (THM1A),15/08/2025,False,,,0,error: stats failed after retries
+"33.77706,-100.86905",33.77706,-100.86905,Galaxy,Helios Phase 2 B,15/03/2026,True,2025-04-01,3.067,18,ok
+"33.21511,-97.20849",33.21511,-97.20849,Core Scientific,Core Scientific Denton Data Center (phase 3),1/08/2025,True,2021-07-01,1.579,20,ok
+"33.873215,-101.84902",33.873215,-101.84902,TeraWulf ,Abernathy Data Center 1,1/11/2025,True,2021-10-01,2.183,19,ok
+"34.387524,-100.052376",34.387524,-100.052376,Iren Ltd,Horizon 1,1/09/2024,False,,,18,ok
+"33.087,-96.816",33.087,-96.816,DataBank,DFW8 - Plano II Data Center,1/07/2024,False,,,0,error: stats failed after retries
+"33.866955,-101.851",33.866955,-101.851,Aligned Data Centers,LBB-02 Abernathy Data Center,15/03/2026,True,2021-10-01,2.682,19,ok
+"34.387547,-100.05527",34.387547,-100.05527,Iren Ltd,Horizon 2,15/11/2024,False,,,17,ok
+"34.82275,-79.72179",34.82275,-79.72179,Amazon AWS,AWS Energy Way Data Center 1 | AWS Energy Way Data Center 2 | AWS Energy Way Data Center 3 | AWS Energy Way Data Center 4,1/10/2025,True,2025-10-01,0.967,20,ok
+"34.389236,-100.05516",34.389236,-100.05516,Iren Ltd,Horizon 4,1/01/2026,False,,,17,ok
+"33.778214,-100.85922",33.778214,-100.85922,Galaxy,Helios Phase 2 A,1/05/2026,False,,,0,error: stats failed after retries
+"33.867912,-101.85097",33.867912,-101.85097,Aligned Data Centers,LBB-01 Abernathy Data Center,1/03/2026,False,,,0,error: stats failed after retries
+"34.9986,-90.039536",34.9986,-90.039536,xAI,Colossus 2 - Macrohard (Building 2),19/01/2026,True,2021-10-01,2.289,19,ok
+"35.014713,-101.30723",35.014713,-101.30723,Crusoe,Goodnight Data Center 3,1/07/2025,False,,,19,ok
+"35.01984,-101.305534",35.01984,-101.305534,Crusoe,Goodnight Data Center 1,1/06/2025,False,,,18,ok
+"34.99756,-90.03487",34.99756,-90.03487,xAI,Colossus 2 - Macrohard (Phase 2) | Google Lease - Colossus 2,1/10/2025,True,2021-10-01,3.213,16,ok
+"34.389282,-100.05345",34.389282,-100.05345,Iren Ltd,Horizon 3,1/01/2026,False,,,0,error: stats failed after retries
+"35.026295,-101.302315",35.026295,-101.302315,Crusoe,Goodnight Data Center 6,15/09/2025,False,,,19,ok
+"35.250874,-81.00099",35.250874,-81.00099,Digital Realty,Data Center Building 2,6/03/2026,False,2024-07-01,-1.648,19,ok
+"35.0199,-101.301865",35.0199,-101.301865,Crusoe,Goodnight Data Center 2,1/06/2025,False,,,19,ok
+"35.20519,-101.83932",35.20519,-101.83932,Duos Technologies,Duos Egde AI DC 2,27/01/2026,False,2025-10-01,0.542,16,ok
+"35.02029,-101.297585",35.02029,-101.297585,Crusoe,Goodnight Data Center 4,1/07/2025,False,,,0,error: stats failed after retries
+"35.31213,-80.70158",35.31213,-80.70158,Power House Data Centers,PowerHouse Charlotte Building 1 | PowerHouse Charlotte Building 2,15/08/2025,True,2021-07-01,3.38,19,ok
+"35.580257,-100.719475",35.580257,-100.719475,Google,Meitner Data Center 1,1/12/2025,True,2025-10-01,1.479,19,ok
+"35.58553,-100.71949",35.58553,-100.71949,Google,Meitner Data Center 3,15/02/2026,False,2024-07-01,0.5,20,ok
+"35.02348,-101.30208",35.02348,-101.30208,Crusoe,Goodnight Data Center 5,15/09/2025,False,,,0,error: stats failed after retries
+"35.599,-81.23",35.599,-81.23,Microsoft,Microsoft Project Yoga Data Center 1,1/07/2024,True,2024-01-01,2.848,20,ok
+"35.582996,-100.71945",35.582996,-100.71945,Google,Meitner Data Center 2,3/02/2026,True,2021-07-01,2.874,20,ok
+"35.250946,-81.00069",35.250946,-81.00069,Digital Realty,Data Center Building 1,6/03/2026,False,,,0,error: stats failed after retries
+"35.623417,-81.31558",35.623417,-81.31558,Microsoft,Microsoft Hickory Data Center Building 1,15/07/2024,True,2024-01-01,1.855,20,ok
+"36.40432,-79.989075",36.40432,-79.989075,Bit Digital,Bit Digital Data Center Buildng 1,5/09/2025,False,,,20,ok
+"35.892326,-81.5543",35.892326,-81.5543,Google,Lenoir NC Data Center Building 4,15/11/2024,True,2025-04-01,4.449,18,ok
+"38.370266,-85.66575",38.370266,-85.66575,Facebook,AI Data Center Building 1,25/01/2024,True,2023-01-01,1.671,18,ok
+"35.73375,-81.20003",35.73375,-81.20003,Microsoft,Microsoft Project Agate Building 1,1/08/2024,False,,,0,error: stats failed after retries
+"36.22239,-86.78433",36.22239,-86.78433,RadiusDC,RadiusDC Nashville Data Center,1/09/2025,True,2025-07-01,1.871,17,ok
+"39.59839,-86.453026",39.59839,-86.453026,Google,Morgan County Data Center Building 2,22/11/2025,False,,,16,ok
+"40.90239,-96.65203",40.90239,-96.65203,Google,Lincoln NE Data Center Building 4,3/10/2025,False,,,19,ok
+"40.90278,-96.65945",40.90278,-96.65945,Google,Lincoln NE Data Center Building 3,15/03/2025,False,2025-04-01,-3.705,18,ok
+"36.406178,-86.36712",36.406178,-86.36712,Facebook,Gallatin Data Center Building 4,1/07/2024,False,,,0,error: stats failed after retries
+"40.06563,-86.54301",40.06563,-86.54301,Facebook,R3-DATACENTER BUILDING 1 | R3-DATACENTER BUILDING 2,15/10/2025,True,2022-10-01,0.865,17,ok
+"41.03072,-85.04945",41.03072,-85.04945,Google,Project Zodiac Fort Wayne Data Center Building 2,1/07/2025,False,2025-07-01,0.581,20,ok
+"38.368523,-85.66328",38.368523,-85.66328,Facebook,AI Data Center Building 2,25/01/2024,False,,,0,error: stats failed after retries
+"41.03632,-85.05475",41.03632,-85.05475,Google,Project Zodiac Fort Wayne Data Center Building 3,31/07/2025,True,2021-07-01,2.395,20,ok
+"41.036697,-85.048775",41.036697,-85.048775,Google,Project Zodiac Fort Wayne Data Center Building 4,1/09/2025,False,2025-07-01,0.742,20,ok
+"39.594707,-86.45323",39.594707,-86.45323,Google,Morgan County Data Center Building 1,22/11/2025,False,,,0,error: stats failed after retries
+"41.03576,-85.05596",41.03576,-85.05596,Google,Project Zodiac Fort Wayne Data Center Building 6,1/09/2025,True,2021-07-01,2.267,20,ok
+"41.34282,-96.09369",41.34282,-96.09369,Google,Omaha NE Data Center Building 4,15/02/2026,True,2021-10-01,3.163,18,ok
+"41.036747,-85.05294",41.036747,-85.05294,Google,Project Zodiac Fort Wayne Data Center Building 5,1/09/2025,True,2021-07-01,1.359,20,ok
+"40.905277,-96.65583",40.905277,-96.65583,Google,Lincoln NE Data Center Building 2,15/03/2025,False,,,0,error: stats failed after retries
+"41.022873,-85.04715",41.022873,-85.04715,Google,Project Zodiac Fort Wayne Data Center Building 7,,False,,,0,error: stats failed after retries
+"41.503994,-87.28106",41.503994,-87.28106,Amazon AWS,Hobart Data Center 2,1/03/2026,True,2024-07-01,1.617,14,ok
+"41.659935,-86.47828",41.659935,-86.47828,Amazon AWS,AWS - St. Olive Township Building 21,1/03/2026,True,2025-07-01,1.197,16,ok
+"41.66012,-86.4767",41.66012,-86.4767,Amazon AWS,AWS - St. Olive Township Building 20,1/09/2025,False,2025-04-01,0.793,15,ok
+"41.66373,-86.47732",41.66373,-86.47732,Amazon AWS,AWS - St. Olive Township Building 22,19/03/2026,False,,,17,ok
+"41.666122,-86.47541",41.666122,-86.47541,Amazon AWS,AWS - St. Olive Township Building 16,15/04/2025,False,2022-10-01,0.513,17,ok
+"41.106186,-96.14439",41.106186,-96.14439,Facebook,Sarpy Nebraska Data Center Building 10,16/08/2024,False,,,0,error: stats failed after retries
+"41.688526,-86.461876",41.688526,-86.461876,Amazon AWS,AWS - St. Olive Township Building 17,15/07/2025,False,,,18,ok
+"41.69068,-86.46167",41.69068,-86.46167,Amazon AWS,AWS - St. Olive Township Building 18,1/08/2025,True,2025-01-01,1.748,17,ok
+"41.50507,-87.28082",41.50507,-87.28082,Amazon AWS,Hobart Data Center 1,1/03/2026,False,,,0,error: stats failed after retries
+"41.659912,-86.47451",41.659912,-86.47451,Amazon AWS,AWS - St. Olive Township Building 19,1/09/2025,False,,,0,error: stats failed after retries
+"42.672234,-87.90868",42.672234,-87.90868,Microsoft,AI Data Center - Mount Pleasant Building 4,25/01/2025,True,2025-10-01,1.207,16,ok
+"41.713512,-86.84118",41.713512,-86.84118,Google,Project Maize,1/09/2025,True,2025-07-01,1.15,17,ok
+"42.672398,-87.91086",42.672398,-87.91086,Microsoft,AI Data Center - Mount Pleasant Building 5,25/01/2025,True,2025-07-01,1.43,16,ok
+"42.69146,-87.94057",42.69146,-87.94057,Microsoft,Microsoft Mount Pleasant Building 5,1/09/2025,False,,,19,ok
+"41.667732,-86.47523",41.667732,-86.47523,Amazon AWS,AWS - St. Olive Township Building 15,15/04/2025,False,,,0,error: stats failed after retries
+"42.694107,-87.94052",42.694107,-87.94052,Microsoft,Microsoft Mount Pleasant Building 4,1/09/2025,False,,,19,ok
+"42.672386,-87.91311",42.672386,-87.91311,Microsoft,AI Data Center - Mount Pleasant Building 6,25/01/2025,True,2025-07-01,1.245,16,ok
+"42.69507,-87.92084",42.69507,-87.92084,Microsoft,Microsoft Mount Pleasant Building 1 ,31/10/2024,True,2025-07-01,0.955,18,ok
+"43.4305,-87.859604",43.4305,-87.859604,Vantage Data Centers,Vantage WI Data Center 2,13/12/2025,False,2025-07-01,0.685,17,ok
+"43.42865,-87.854095",43.42865,-87.854095,Vantage Data Centers,Vantage WI Data Center 3,1/02/2026,True,2025-07-01,1.565,17,ok
+"42.690598,-87.92453",42.690598,-87.92453,Microsoft,Microsoft Mount Pleasant Building 2,1/09/2025,False,,,0,error: stats failed after retries
+"43.50561,-88.81687",43.50561,-88.81687,Facebook,Beaver Dam Data Center 2,1/06/2025,True,2024-07-01,0.99,15,ok
+"43.433285,-87.85471",43.433285,-87.85471,Vantage Data Centers,Vantage WI Data Center 1,13/12/2025,True,2025-04-01,0.986,17,ok
+"42.695232,-87.92732",42.695232,-87.92732,Microsoft,Microsoft Mount Pleasant Building 3,1/09/2025,False,,,0,error: stats failed after retries
+"43.425785,-87.85931",43.425785,-87.85931,Vantage Data Centers,Vantage WI Data Center 4,1/04/2026,False,,,0,error: stats failed after retries
+"43.509846,-88.81457",43.509846,-88.81457,Facebook,Beaver Dam Data Center 1,15/06/2025,True,2025-07-01,1.226,14,ok

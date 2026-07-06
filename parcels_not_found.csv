@@ -1,0 +1,32 @@
+aterio_datacenter_building_unique_id,datacenter_campus_name,datacenter_building_name,provider_name,full_address,state_code,country_code,location_latitude,location_longitude,reason
+c5fe22bd-0670-427c-ae03-5674b8e007ef,,MIWI1 Wells Building Data Center,1547 Critical Systems Realty,"324 East Wisconsin Avenue, Milwaukee, WI, USA",WI,US,43.03904,-87.90704,no_parcel_found
+55e23001-ee1c-4b82-956d-6149c43617e3,"St. Joseph, AWS Campus - Project Rainier",AWS - St. Olive Township Building 1,Amazon AWS,"55001-55499 Elderberry Rd, New Carlisle, IN, USA",IN,US,41.692,-86.463,no_parcel_found
+1c31dc19-cc88-4518-a01b-05a2f8445d59,Hancock County MegaSite,Hancock Cty MegaSite Data Center 2,Company Not Disclosed,"3400 W 500 N, McCordsville, IN 46055, USA",IN,US,39.857494,-85.8682,no_parcel_found
+1fd3239a-1129-4199-92b8-e4b9a23613c6,GW Ranch Project,GW Ranch Data Center 8,Company Not Disclosed,"TX-18, Fort Stockton, TX 79735, USA",TX,US,31.177286,-102.89315,no_parcel_found
+34158b94-b5c6-4233-913d-583cf75be9ff,HyperGrid Data Center Campus,Hypergrid AI Data Center 5,Company Not Disclosed,"89FQ+6PC Amarillo, Texas, USA",TX,US,35.317142,-101.605225,no_parcel_found
+3d6be780-4c55-4bc1-a503-564148f111aa,Comanche Circle,Sailfish Digital Ventures Campus E Data Center 2,Company Not Disclosed,"6760-6780 FM 51, Tolar, TX, USA",TX,US,32.287563,-97.87922,no_parcel_found
+c69be86e-dd3d-413d-8459-36d369a5e81b,HyperGrid Data Center Campus,Hypergrid AI Data Center 21,Company Not Disclosed,"89FQ+6PC Amarillo, Texas, USA",TX,US,35.317142,-101.605225,no_parcel_found
+d40ce920-2468-11f0-ad1d-d192baecfac4,,Van Data Center,Company Not Disclosed,"4141 FM1995, Van, TX 75790, USA",TX,US,32.495937,-95.63311,no_parcel_found
+2c88b8b7-c829-4a1e-a80e-676f4f6e757b,"Red Oak, Compass Campus",Red Oak IV  Dallas/Fort Worth,Compass Datacenters,"441 Austin Boulevard, Red Oak, TX",TX,US,32.544346,-96.80234,no_parcel_found
+ffe8422d-2d52-4416-8fa7-6184cb57afb9,"Red Oak, Compass Campus",Red Oak III  Dallas/Fort Worth,Compass Datacenters,"481 N Austin Boulevard, Red Oak, TX",TX,US,32.541523,-96.802216,no_parcel_found
+e31eaab0-bb14-4fff-8dc9-07bf539af449,"Westover Hills, Cyrusone Campus",SAT2 San Antonio Data Center Building 2,CyrusOne,"9655 Raba Dr, San Antonio, TX, USA",TX,US,29.470829,-98.670616,no_parcel_found
+69ddcdda-8fcd-45a9-a6af-caca12226128,,HOU3 -Westway Park III Data Center,DataBank,"11003 Corporate Centre Dr, Houston, TX 77041, USA",TX,US,29.84406,-95.560356,no_parcel_found
+b089feb5-3250-4756-87af-3a44f084e48b,DataBank Plano Campus,DFW8 - Plano II Data Center,DataBank,"8375 Dominion Pkwy, Plano, TX, USA",TX,US,33.087,-96.816,no_parcel_found
+f9993610-f08f-42bd-a744-2246b2cde3dd,,HOU5 -Houston Galleria Data Center,DataBank,"4201 Southwest Freeway, Houston, TX 77027, USA",TX,US,29.728128,-95.44511,no_parcel_found
+0380747b-7f2c-447b-8462-a445c5f5f916,Project Domino,R3-DATACENTER BUILDING 2,Facebook,"1998-1004 N 400 W, Lebanon, IN 46052, USA",IN,US,40.06563,-86.54301,no_parcel_found
+3faeede2-4f05-4733-ad81-f851382b26af,Project Domino,AI-NETWORK BUILDING,Facebook,"1998-1004 N 400 W, Lebanon, IN 46052, USA",IN,US,40.05928,-86.53532,no_parcel_found
+505848df-e2cb-4b0f-a054-cca444b61ac2,"Sarpy Nebraska, Meta Campus",Sarpy Nebraska Data Center Building 3,Facebook,"14734 Friend Plz, Springfield, NE",NE,US,41.122612,-96.14469,no_parcel_found
+16ba6a89-3bbb-47c3-98ca-c4fc119e3dfa,"Fort Wayne, Google Campus",Project Zodiac Fort Wayne Data Center Building 5,Google,"E Tillman Rd & Adams Ctr Rd, 46816 Fort Wayne, Indiana",IN,US,41.036747,-85.05294,no_parcel_found
+5667b0cd-1c5a-49c2-b7bb-c93c146a01c4,Google Alamo Data Center Campus,Google Red Oak Data Center Building 1,Google,"156 N. Austin Boulevard, Red Oak, Texas",TX,US,32.539196,-96.79301,no_parcel_found
+b78f61d7-406e-4451-9b65-6f5787529c7f,"Lenoir, Google Campus",Lenoir NC Data Center Building 2,Google,"1110 Overlook Dr SW, Lenoir, NC, USA",NC,US,35.89219,-81.547455,no_parcel_found
+337d6ebe-63c3-495a-b007-6d97c81d8943,Boyd Farm Data Center Campus,Microsoft Project Yoga Data Center 5,Microsoft,"1260 Old Maiden Rd, 28650 Maiden, North Carolina",NC,US,35.591,-81.231,no_parcel_found
+bb3ca2ae-9381-409f-92ce-0ec64e61e673,"Person County, Microsoft Campus",Microsoft Person County Data Center 3,Microsoft,"F293+793 Roxboro, North Carolina, USA",NC,US,36.468147,-78.996574,no_parcel_found
+cbf75b38-2d96-41ef-ba44-a5d91d3f8374,Project Horizon,Project Horizon AI Data Center 1,Poolside,"Fort Stockton, Texas 79735, USA",TX,US,30.61578,-102.56111,no_parcel_found
+87f95852-d850-473b-b3c0-89ca13dd0da5,"Charlotte, Powerhouse Campus",PowerHouse Charlotte Building 1,Power House Data Centers,"10800 University City Blvd, Charlotte, NC, USA",NC,US,35.31213,-80.70158,no_parcel_found
+0504c94d-f430-48f0-9854-88064a3d985c,"Fort Worth, QTS Campus",Fort Worth - Dallas Data Center Building 2,QTS Data Centers,"14100 Park Vista Boulevard, Fort Worth, TX, USA",TX,US,32.9874,-97.25865,no_parcel_found
+4233e8e8-bd36-4092-be6f-d5815af4e1a7,"Austin, Skybox Campus",Austin 1 Data Center,Skybox Datacenters,"600 New Meister Lane, Pflugerville, TX",TX,US,30.482676,-97.62301,no_parcel_found
+4c845692-e864-4224-b90b-157939053235,"Legacy, Skybox Campus",Legacy V Data Center,Skybox Datacenters,"6815 Communications Parkway, Plano, TX, USA",TX,US,33.06904,-96.83592,no_parcel_found
+cd6f3ade-30c4-4dfe-ab80-6e156e2d1bfe,,Houston Data Center,Skybox Datacenters,"22000 Franz Rd, Katy, TX ",TX,US,29.803062,-95.755684,no_parcel_found
+df45ffc0-11f9-4391-bf18-bfde132c2fa2,"Hutto, Skybox Campus",Power Campus Austin Data Center Building 2,Skybox Datacenters,"3399 Co Rd 132, Hutto, TX, USA",TX,US,30.540564,-97.52029,no_parcel_found
+2cc67396-2ba8-437d-8225-5af96e036050,"San Antonio, Stream Data Centers Campus",San Antonio III,Stream Data Centers,"11203 W MILITARY DRIVE, SAN ANTONIO, TX, USA",TX,US,29.45,-98.714,no_parcel_found
+00e4e2d6-37f6-4062-a6ab-c788d135d7d7,,Houston 2 Data Center (Ex Data Foundry),Switch Data Centers,"660 Greens Parkway, Houston, TX, USA",TX,US,29.945246,-95.42423,no_parcel_found
